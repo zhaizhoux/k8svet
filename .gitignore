@@ -1,0 +1,12 @@
+# Binaries
+k8svet
+*.exe
+*.test
+*.out
+coverage.txt
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
